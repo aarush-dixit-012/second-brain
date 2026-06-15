@@ -1,0 +1,10 @@
+# Ignore local Obsidian configuration overrides
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/graph.json
+.obsidian/sync-local-settings.json
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
